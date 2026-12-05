@@ -1,36 +1,5 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abdul Raheem — portfolio
 
-## Getting Started
+Open this folder in VS Code. Run `npm install`, then `npm run dev`. Open http://localhost:3000. Run `npm run build` to check production compilation. Deploy by importing this folder's Git repository into Vercel as a Next.js project.
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit content in app/page.tsx and colors/layout in app/globals.css. The portrait is in public/portrait.webp. Project graphics are original typographic placeholders, not screenshots. Replace them with actual project screenshots when available. The AI project links to the GitHub profile, not an unverified repository. FabricFury stack follows your earlier clarification; verify before publishing. Contact uses mailto and copy email; no server-side email service. Resume intentionally omitted because the supplied version includes excluded experience and conflicting technical claims. Add a corrected PDF later. No phone number or upcoming employment is published. No paid services required by this source. Dependency installation and production build must be verified locally.

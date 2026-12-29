@@ -1,5 +1,29 @@
 # Abdul Raheem — portfolio
 
-Open this folder in VS Code. Run `npm install`, then `npm run dev`. Open http://localhost:3000. Run `npm run build` to check production compilation. Deploy by importing this folder's Git repository into Vercel as a Next.js project.
+Personal portfolio for Abdul Raheem, a full-stack developer based in Hyderabad, India.
 
-Edit content in app/page.tsx and colors/layout in app/globals.css. The portrait is in public/portrait.webp. Project graphics are original typographic placeholders, not screenshots. Replace them with actual project screenshots when available. The AI project links to the GitHub profile, not an unverified repository. FabricFury stack follows your earlier clarification; verify before publishing. Contact uses mailto and copy email; no server-side email service. Resume intentionally omitted because the supplied version includes excluded experience and conflicting technical claims. Add a corrected PDF later. No phone number or upcoming employment is published. No paid services required by this source. Dependency installation and production build must be verified locally.
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Checks
+
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
+## Content
+
+- Page copy and project data live in `app/page.tsx` and `app/data.ts`.
+- Theme, gallery, and brand icons live in `app/magic.tsx`.
+- Layout, color, and Lumos / Nox themes live in `app/globals.css`.
+- Portrait: `public/portrait.webp`. Community photos stay in `public/`.
+
+Contact uses `mailto` and copy-to-clipboard. There is no server-side email service.
